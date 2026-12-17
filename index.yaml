@@ -135,6 +135,18 @@ entries:
   restic-backup:
   - apiVersion: v2
     appVersion: 0.8.6
+    created: "2026-12-17T10:43:30.371919391Z"
+    description: A Helm chart for Kubernetes
+    digest: 9d5b1dedba3ed9b513512f0a7f8ee444c068fd8a0395aa33e256d201e95b3829
+    maintainers:
+    - name: tgruenert
+    name: restic-backup
+    type: application
+    urls:
+    - https://github.com/realestatepilot/helm-charts/releases/download/restic-backup-0.6.1/restic-backup-0.6.1.tgz
+    version: 0.6.1
+  - apiVersion: v2
+    appVersion: 0.8.6
     created: "2026-02-19T07:19:21.748708069Z"
     description: A Helm chart for Kubernetes
     digest: 28da9e1f5e242abc43369f4c383b931016edf244a43aeec720b1811de5b9850a
@@ -402,4 +414,4 @@ entries:
     urls:
     - https://github.com/realestatepilot/helm-charts/releases/download/static-persistence-0.1.0/static-persistence-0.1.0.tgz
     version: 0.1.0
-generated: "2026-02-19T07:19:21.748929346Z"
+generated: "2026-12-17T10:43:30.372012002Z"
