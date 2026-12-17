@@ -78,6 +78,10 @@ resticPruneTimeout: "12h"
 
 # cacheDir:
 #   hostPath: "/data/restic-cache-dir"
+# or 
+# cacheDir:
+#   ephemeral: 
+#     volumeClaimTemplate: ...
 
 # Required values:
 #
